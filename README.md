@@ -1,3 +1,19 @@
+> **HavocAI mirror of https://gitlab.com/eidheim/Simple-WebSocket-Server (MIT).**
+>
+> gitlab.com refuses git clones of upstream. curl retrieves the ref advertisement over
+> the same URL with git's user agent and gets HTTP 200, while git gets 403 on protocol
+> v0, v1 and v2 and on HTTP/1.1, from CI and from a developer machine alike, so no client
+> setting recovers it. The havocos container publish failed on it twice; local builds only
+> survived because the earlier fetch was still sitting in `_deps`.
+>
+> This copy is seeded from the last good local clone, whose head matched the upstream ref
+> advertisement exactly. Everything below this notice is upstream's README, and no source
+> file has been modified — the only Havoc commit is the one that added these lines.
+>
+> Consumed by `services/autonomy/src/havoc_sensor/proteus_radar_interface/CMakeLists.txt`
+> in HavocAI/havocos, via `FetchContent`. That declaration is not pinned to a revision, so
+> this mirror does not make the build reproducible — it only stops it depending on gitlab.
+
 Simple-WebSocket-Server
 =================
 
